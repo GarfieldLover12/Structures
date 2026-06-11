@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//schmickerson Gorlborn was here
 struct Student {
     char name[50];//holds name of the student
     int age;//holds the age
